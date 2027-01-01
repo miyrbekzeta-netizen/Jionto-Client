@@ -1,9 +1,31 @@
-# |Jiorno Client
+# Jiorno Client
 
-## Setup
+An open-source Minecraft client focused on visual customization and user experience.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+## Project Overview
+
+Jiorno Client aims to provide customizable visual features while maintaining performance, stability, and clean code architecture.
+
+## Development Goals
+
+- Advanced visual customization
+- Rendering improvements
+- Customizable user interface
+- Performance optimization
+- Modular architecture
+- Minecraft compatibility improvements
+
+## Technology Stack
+
+- Java
+- Fabric
+- Gradle
+- Minecraft 1.21.11
+
+## Contributing
+
+Contributions, bug reports, and feature suggestions are welcome.
 
 ## License
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+Distributed under the MIT License.
